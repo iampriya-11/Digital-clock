@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Digital Clock</title>
+  </head>
+  <body>
+    <h1 id="clock"></h1>
+
+    <script>
+      function updateClock() {
+        let now = new Date(); // get current time
+        let time = now.toLocaleTimeString(); // format as hh:mm:ss
+        document.getElementById("clock").textContent = time;
+      }
+
+      // update every second
+      setInterval(updateClock, 1000);
+
+      // run immediately once
+      updateClock();
+    </script>
+  </body>
+</html>
